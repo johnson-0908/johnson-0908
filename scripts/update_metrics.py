@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""从 GitHub API 刷新 assets/metrics-dark.svg 和 assets/metrics-light.svg。"""
+"""从 GitHub API 刷新 assets/metrics-zh-dark.svg 和 assets/metrics-zh-light.svg。"""
 
 from __future__ import annotations
 
@@ -76,7 +76,7 @@ def fetch_graphql(login: str, token: str) -> dict:
 
 
 def read_previous_contributions() -> int:
-    svg_path = ASSETS / "metrics-dark.svg"
+    svg_path = ASSETS / "metrics-zh-dark.svg"
     if not svg_path.exists():
         return 0
     text = svg_path.read_text(encoding="utf-8")
@@ -150,7 +150,7 @@ def main() -> int:
     ]
 
     for theme in ("dark", "light"):
-        out = ASSETS / f"metrics-{theme}.svg"
+        out = ASSETS / f"metrics-zh-{theme}.svg"
         out.write_text(render_svg(theme, stats), encoding="utf-8")
 
     print(

@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://johnson-0908.github.io" title="打开个人主页">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2" />
-      <img alt="你好，我是 Johnson" src="./assets/hero-dark.svg?v=2" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-zh-light.svg" />
+      <img alt="你好，我是 Johnson" src="./assets/hero-zh-dark.svg" width="100%" />
     </picture>
   </a>
 </p>
@@ -20,9 +20,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg?v=2" />
-    <img alt="GitHub 活跃概览" src="./assets/metrics-dark.svg?v=2" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-zh-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-zh-light.svg" />
+    <img alt="GitHub 活跃概览" src="./assets/metrics-zh-dark.svg" width="100%" />
   </picture>
 </p>
 
@@ -30,9 +30,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=2" />
-    <img alt="常用技术栈" src="./assets/stack-dark.svg?v=2" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-zh-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-zh-light.svg" />
+    <img alt="常用技术栈" src="./assets/stack-zh-dark.svg" width="100%" />
   </picture>
 </p>
 
@@ -56,8 +56,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg?v=2" />
-    <img alt="页脚" src="./assets/footer-dark.svg?v=2" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-zh-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-zh-light.svg" />
+    <img alt="页脚" src="./assets/footer-zh-dark.svg" width="100%" />
   </picture>
 </p>
