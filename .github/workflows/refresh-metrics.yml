@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/*-v7-*.svg scripts/contrib_snapshot.json
+          git add assets/*-v7-*.svg assets/*-v8-*.svg scripts/contrib_snapshot.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh geek profile SVGs"
             git push

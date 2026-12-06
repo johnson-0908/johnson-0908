@@ -17,9 +17,9 @@ Independent full-stack engineer based in Shenzhen. I build web systems, cross-pl
 <p>
   <a href="https://johnson-0908.github.io/#activity">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-v7-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/activity-v7-light.svg" />
-      <img alt="2026 Activity" src="./assets/activity-v7-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-v8-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/activity-v8-light.svg" />
+      <img alt="2026 Activity" src="./assets/activity-v8-dark.svg" width="100%" />
     </picture>
   </a>
 </p>
@@ -52,5 +52,3 @@ Independent full-stack engineer based in Shenzhen. I build web systems, cross-pl
     </td>
   </tr>
 </table>
-
-<sub>Note: Public repositories containing <code>update</code> in their names host desktop installers and OTA release manifests.</sub>

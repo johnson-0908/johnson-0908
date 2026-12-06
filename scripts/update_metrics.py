@@ -402,7 +402,7 @@ def main() -> int:
     ASSETS.mkdir(parents=True, exist_ok=True)
     for theme in ("dark", "light"):
         (ASSETS / f"banner-v7-{theme}.svg").write_text(render_banner(theme), encoding="utf-8")
-        (ASSETS / f"activity-v7-{theme}.svg").write_text(render_activity(theme, stats), encoding="utf-8")
+        (ASSETS / f"activity-v8-{theme}.svg").write_text(render_activity(theme, stats), encoding="utf-8")
         (ASSETS / f"stack-v7-{theme}.svg").write_text(render_stack(theme), encoding="utf-8")
 
     print(f"OK year={stats['year']} total={stats['total']} private={stats['has_private']} active={stats['active_days']} releases={stats['releases']} streak={stats['longest_streak']}")
