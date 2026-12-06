@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh assets/metrics-dark.svg and assets/metrics-light.svg from GitHub API."""
+"""从 GitHub API 刷新 assets/metrics-dark.svg 和 assets/metrics-light.svg。"""
 
 from __future__ import annotations
 
@@ -21,8 +21,7 @@ THEMES = {
         "card_border": "#212836",
         "num": "#F8FAFC",
         "label": "#94A3B8",
-        "sub": "#64748B",
-        "idx": "#475569",
+        "tag": "#64748B",
         "accents": ["#38BDF8", "#818CF8", "#2DD4BF", "#A78BFA"],
     },
     "light": {
@@ -30,8 +29,7 @@ THEMES = {
         "card_border": "#CBD5E1",
         "num": "#0F172A",
         "label": "#475569",
-        "sub": "#64748B",
-        "idx": "#94A3B8",
+        "tag": "#94A3B8",
         "accents": ["#0284C7", "#4F46E5", "#0D9488", "#7C3AED"],
     },
 }
@@ -82,34 +80,44 @@ def read_previous_contributions() -> int:
     if not svg_path.exists():
         return 0
     text = svg_path.read_text(encoding="utf-8")
-    match = re.search(r'font-size="32"[^>]*>(\d+)</text>\s*<text[^>]*>CONTRIBUTIONS', text)
+    match = re.search(r'font-size="31"[^>]*>(\d+)</text>\s*<text[^>]*>代码提交与贡献', text)
     return int(match.group(1)) if match else 0
 
 
 def render_svg(theme_name: str, stats: list[tuple[str, str, str]]) -> str:
     t = THEMES[theme_name]
     cards = []
-    for i, (value, label, sub) in enumerate(stats):
+    for i, (value, label, tag) in enumerate(stats):
         x = 1 + i * 304
         tx = x + 21
         ix = x + 263
         accent = t["accents"][i]
         cards.append(
-            f"""  <!-- Card {i + 1} -->
-  <rect x="{x}" y="1" width="286" height="112" rx="14" fill="{t['card_bg']}" stroke="{t['card_border']}" stroke-width="1.2"/>
-  <rect x="{tx}" y="18" width="26" height="2.5" rx="1.25" fill="{accent}"/>
-  <text x="{ix}" y="24" text-anchor="end" class="mono" font-size="10.5" fill="{t['idx']}">0{i + 1}</text>
-  <text x="{tx}" y="62" class="sans" font-size="32" font-weight="700" letter-spacing="-0.8" fill="{t['num']}">{value}</text>
-  <text x="{tx}" y="83" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.7" fill="{t['label']}">{label}</text>
-  <text x="{tx}" y="100" class="sans" font-size="11.5" fill="{t['sub']}">{sub}</text>"""
+            f"""  <!-- 0{i + 1} -->
+  <rect x="{x}" y="1" width="286" height="104" rx="14" fill="{t['card_bg']}" stroke="{t['card_border']}" stroke-width="1.2"/>
+  <rect x="{tx}" y="18" width="28" height="3" rx="1.5" fill="{accent}" class="b{i + 1}"/>
+  <text x="{ix}" y="24" text-anchor="end" class="sans" font-size="11.5" fill="{t['tag']}">{tag}</text>
+  <text x="{tx}" y="62" class="sans" font-size="31" font-weight="700" letter-spacing="-0.6" fill="{t['num']}">{value}</text>
+  <text x="{tx}" y="86" class="sans" font-size="12.5" fill="{t['label']}">{label}</text>"""
         )
 
     body = "\n\n".join(cards)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="114" viewBox="0 0 1200 114" fill="none" role="img" aria-label="GitHub Metrics Snapshot">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="106" viewBox="0 0 1200 106" fill="none" role="img" aria-label="GitHub 活跃概览">
   <defs>
     <style>
-      .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif; }}
-      .mono {{ font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }}
+      .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Segoe UI', sans-serif; }}
+      .mono {{ font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace; }}
+      @keyframes breathe {{
+        0%, 100% {{ opacity: 0.45; }}
+        50% {{ opacity: 1; }}
+      }}
+      .b1 {{ animation: breathe 3.6s ease-in-out infinite; }}
+      .b2 {{ animation: breathe 3.6s ease-in-out 0.9s infinite; }}
+      .b3 {{ animation: breathe 3.6s ease-in-out 1.8s infinite; }}
+      .b4 {{ animation: breathe 3.6s ease-in-out 2.7s infinite; }}
+      @media (prefers-reduced-motion: reduce) {{
+        .b1, .b2, .b3, .b4 {{ animation: none; opacity: 1; }}
+      }}
     </style>
   </defs>
 
@@ -120,7 +128,7 @@ def render_svg(theme_name: str, stats: list[tuple[str, str, str]]) -> str:
 
 def main() -> int:
     if not TOKEN:
-        print("Skipping metrics update: GITHUB_TOKEN or PROFILE_TOKEN not set.", file=sys.stderr)
+        print("跳过更新：未设置 GITHUB_TOKEN 或 PROFILE_TOKEN。", file=sys.stderr)
         return 1
 
     user = fetch_graphql(USERNAME, TOKEN)
@@ -130,17 +138,15 @@ def main() -> int:
     fetched_contribs = user["contributionsCollection"]["contributionCalendar"]["totalContributions"]
     since_year = user["createdAt"][:4]
 
-    # Default GITHUB_TOKEN cannot see private contributions; avoid regressing the count
-    # unless a dedicated PROFILE_TOKEN secret is provided.
     has_pat = bool(os.environ.get("PROFILE_TOKEN"))
     prev_contribs = read_previous_contributions()
     contributions = fetched_contribs if has_pat else max(fetched_contribs, prev_contribs)
 
     stats = [
-        (str(contributions), "CONTRIBUTIONS (1Y)", "近一年提交与活跃贡献"),
-        (str(shipped_releases), "SHIPPED RELEASES", "公开软件与 OTA 版本发布"),
-        (str(public_repos), "PUBLIC REPOSITORIES", "含开源项目、指南与发布源"),
-        (since_year, "ACTIVE SINCE", "持续交付全栈与 AI 工具"),
+        (str(contributions), "代码提交与贡献", "近一年"),
+        (str(shipped_releases), "公开版本发布", "累计"),
+        (str(public_repos), "公开仓库", "当前"),
+        (since_year, "加入 GitHub", "年份"),
     ]
 
     for theme in ("dark", "light"):
@@ -148,7 +154,7 @@ def main() -> int:
         out.write_text(render_svg(theme, stats), encoding="utf-8")
 
     print(
-        f"Updated metrics for {USERNAME}: "
+        f"已刷新 {USERNAME} 数据: "
         f"contributions={contributions}, releases={shipped_releases}, public_repos={public_repos}, since={since_year}"
     )
     return 0

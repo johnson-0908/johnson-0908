@@ -1,113 +1,131 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none" role="img" aria-label="Johnson Jiang — Full-Stack and AI Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="268" viewBox="0 0 1200 268" fill="none" role="img" aria-label="你好，我是 Johnson">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="268" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B0F17"/>
-      <stop offset="55%" stop-color="#0D1320"/>
+      <stop offset="55%" stop-color="#0E1422"/>
       <stop offset="100%" stop-color="#0A0E16"/>
     </linearGradient>
-    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 40) rotate(145) scale(520 320)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.06"/>
+    <radialGradient id="orbA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#0B0F17" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 260) rotate(-18) scale(420 200)">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.09"/>
+    <radialGradient id="orbB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#0B0F17" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="topEdge" x1="120" y1="1" x2="1080" y2="1" gradientUnits="userSpaceOnUse">
+    <linearGradient id="shimmer" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.55"/>
-      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="nameGrad" x1="56" y1="88" x2="460" y2="142" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="72%" stop-color="#E2E8F0"/>
-      <stop offset="100%" stop-color="#BAE6FD"/>
+    <linearGradient id="panelBg" x1="806" y1="36" x2="1144" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0C1220" stop-opacity="0.96"/>
     </linearGradient>
-    <linearGradient id="panelBg" x1="806" y1="40" x2="1144" y2="240" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#111827" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#0B111E" stop-opacity="0.96"/>
-    </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.75" stroke-opacity="0.45"/>
-      <circle cx="0" cy="0" r="1" fill="#334155" fill-opacity="0.55"/>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1" fill="#334155" fill-opacity="0.55"/>
     </pattern>
     <clipPath id="clip">
-      <rect x="1" y="1" width="1198" height="278" rx="18"/>
+      <rect x="1" y="1" width="1198" height="266" rx="18"/>
     </clipPath>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif; }
-      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
-      @keyframes pulse {
-        0%, 100% { opacity: 0.9; transform: scale(1); }
-        50% { opacity: 0.25; transform: scale(1.9); }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Segoe UI', sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace; }
+      @keyframes pulseRing {
+        0%, 100% { opacity: 0.7; transform: scale(1); }
+        50% { opacity: 0; transform: scale(2.2); }
       }
-      .pulse-ring { transform-origin: 73px 58px; animation: pulse 2.8s ease-in-out infinite; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes driftA {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(-34px, 18px); }
+      }
+      @keyframes driftB {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(28px, -16px); }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-280px); }
+        100% { transform: translateX(1260px); }
+      }
+      @keyframes barWave {
+        0%, 100% { transform: scaleY(0.45); opacity: 0.45; }
+        50% { transform: scaleY(1); opacity: 0.95; }
+      }
+      .ring { transform-origin: 73px 57px; animation: pulseRing 2.6s ease-out infinite; }
+      .cursor { animation: blink 1.05s steps(1) infinite; }
+      .orb-a { animation: driftA 11s ease-in-out infinite; }
+      .orb-b { animation: driftB 13s ease-in-out infinite; }
+      .sweep-line { animation: sweep 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .w1 { transform-origin: 1094px 54px; animation: barWave 1.6s ease-in-out infinite; }
+      .w2 { transform-origin: 1100px 54px; animation: barWave 1.6s ease-in-out 0.25s infinite; }
+      .w3 { transform-origin: 1106px 54px; animation: barWave 1.6s ease-in-out 0.5s infinite; }
+      .w4 { transform-origin: 1112px 54px; animation: barWave 1.6s ease-in-out 0.75s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .ring, .cursor, .orb-a, .orb-b, .sweep-line, .w1, .w2, .w3, .w4 { animation: none; }
+      }
     </style>
   </defs>
 
   <g clip-path="url(#clip)">
-    <rect x="1" y="1" width="1198" height="278" fill="url(#bg)"/>
-    <rect x="1" y="1" width="1198" height="278" fill="url(#grid)"/>
-    <rect x="1" y="1" width="1198" height="278" fill="url(#glowA)"/>
-    <rect x="1" y="1" width="1198" height="278" fill="url(#glowB)"/>
+    <rect x="1" y="1" width="1198" height="266" fill="url(#bg)"/>
+    <rect x="1" y="1" width="1198" height="266" fill="url(#dots)"/>
 
-    <!-- Subtle top corner coordinates -->
-    <path d="M 18 18 L 30 18 M 18 18 L 18 30" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
-    <path d="M 1182 18 L 1170 18 M 1182 18 L 1182 30" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
-    <path d="M 18 262 L 30 262 M 18 262 L 18 250" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
-    <path d="M 1182 262 L 1170 262 M 1182 262 L 1182 250" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <!-- Soft breathing glow orbs -->
+    <circle cx="940" cy="48" r="280" fill="url(#orbA)" class="orb-a"/>
+    <circle cx="220" cy="240" r="220" fill="url(#orbB)" class="orb-b"/>
+
+    <!-- Top sweeping light -->
+    <rect x="0" y="1" width="260" height="2" fill="url(#shimmer)" class="sweep-line"/>
 
     <!-- Status pill -->
-    <rect x="56" y="44" width="222" height="28" rx="14" fill="#0F172A" stroke="#243047" stroke-width="1"/>
-    <circle cx="73" cy="58" r="5" fill="#34D399" opacity="0.28" class="pulse-ring"/>
-    <circle cx="73" cy="58" r="3.5" fill="#34D399"/>
-    <text x="86" y="62" class="mono" font-size="11" font-weight="500" letter-spacing="0.9" fill="#CBD5E1">SHENZHEN · CN · UTC+8</text>
+    <rect x="56" y="43" width="170" height="28" rx="14" fill="#0F172A" stroke="#243047" stroke-width="1"/>
+    <circle cx="73" cy="57" r="4.5" fill="#34D399" class="ring"/>
+    <circle cx="73" cy="57" r="3.5" fill="#34D399"/>
+    <text x="86" y="61.5" class="sans" font-size="12" fill="#CBD5E1">深圳 · 日常写代码中</text>
 
-    <!-- Display Name -->
-    <text x="56" y="132" class="sans" font-size="52" font-weight="700" letter-spacing="-1.4" fill="url(#nameGrad)">Johnson Jiang</text>
+    <!-- Main Greeting -->
+    <text x="56" y="130" class="sans" font-size="44" font-weight="700" letter-spacing="-0.6" fill="#F8FAFC">你好，我是 Johnson<tspan fill="#38BDF8" class="cursor">_</tspan></text>
 
-    <!-- Identity & Role -->
-    <text x="56" y="166" class="mono" font-size="13.5" font-weight="500" fill="#7DD3FC">Full-Stack &amp; AI Engineer<tspan fill="#475569">  /  </tspan><tspan font-size="13" font-weight="400" fill="#94A3B8">JiangYongSheng · @johnson-0908</tspan></text>
+    <!-- Simple subtitle -->
+    <text x="56" y="164" class="sans" font-size="15.5" font-weight="500" fill="#7DD3FC">全栈开发者<tspan fill="#475569">  ·  </tspan><tspan class="mono" font-size="13.5" font-weight="400" fill="#94A3B8">JiangYongSheng (@johnson-0908)</tspan></text>
 
-    <!-- Hairline accent -->
-    <rect x="56" y="185" width="44" height="2" rx="1" fill="#38BDF8" opacity="0.75"/>
+    <!-- Grounded description -->
+    <text x="56" y="206" class="sans" font-size="15" fill="#CBD5E1">平时主要写 Web 全栈项目和桌面小工具，也在折腾 AI 相关应用。</text>
+    <text x="56" y="232" class="sans" font-size="13.5" fill="#64748B">这里用来存放平时写的代码、文档笔记和客户端更新包，欢迎随便逛逛。</text>
 
-    <!-- Bilingual Value Prop -->
-    <text x="56" y="214" class="sans" font-size="15.5" font-weight="400" fill="#E2E8F0">Building reliable full-stack systems, desktop apps, and AI-powered tools.</text>
-    <text x="56" y="239" class="sans" font-size="13.5" font-weight="400" fill="#94A3B8">专注可靠的全栈系统、跨平台桌面应用与 AI 工程实践，偏好清晰边界与可验证交付。</text>
+    <!-- Right-side compact info card -->
+    <rect x="804" y="38" width="340" height="192" rx="14" fill="url(#panelBg)" stroke="#243047" stroke-width="1"/>
+    <circle cx="824" cy="54" r="3.8" fill="#334155"/>
+    <circle cx="837" cy="54" r="3.8" fill="#334155"/>
+    <circle cx="850" cy="54" r="3.8" fill="#334155"/>
+    <text x="868" y="58" class="sans" font-size="11.5" fill="#64748B">个人小卡片</text>
+    <!-- Subtle activity bars -->
+    <rect x="1093" y="48" width="2.5" height="12" rx="1.25" fill="#38BDF8" class="w1"/>
+    <rect x="1099" y="48" width="2.5" height="12" rx="1.25" fill="#38BDF8" class="w2"/>
+    <rect x="1105" y="48" width="2.5" height="12" rx="1.25" fill="#818CF8" class="w3"/>
+    <rect x="1111" y="48" width="2.5" height="12" rx="1.25" fill="#34D399" class="w4"/>
+    <line x1="805" y1="70" x2="1143" y2="70" stroke="#1E293B" stroke-width="1"/>
 
-    <!-- Right-side architectural profile card -->
-    <rect x="802" y="42" width="342" height="196" rx="12" fill="url(#panelBg)" stroke="#243047" stroke-width="1"/>
-    <!-- Window bar -->
-    <circle cx="822" cy="58" r="4" fill="#334155"/>
-    <circle cx="836" cy="58" r="4" fill="#334155"/>
-    <circle cx="850" cy="58" r="4" fill="#334155"/>
-    <text x="1126" y="62" text-anchor="end" class="mono" font-size="10.5" letter-spacing="0.4" fill="#64748B">profile.yaml</text>
-    <line x1="803" y1="74" x2="1143" y2="74" stroke="#1E293B" stroke-width="1"/>
+    <text x="824" y="98" class="sans" font-size="12.5" fill="#64748B">坐标</text>
+    <text x="892" y="98" class="sans" font-size="12.5" fill="#E2E8F0">广东 · 深圳</text>
 
-    <!-- Spec rows -->
-    <text x="822" y="100" class="mono" font-size="11.5" fill="#64748B">backend:</text>
-    <text x="898" y="100" class="mono" font-size="11.5" fill="#E2E8F0">Go · Python · Rust</text>
+    <text x="824" y="124" class="sans" font-size="12.5" fill="#64748B">后端</text>
+    <text x="892" y="124" class="mono" font-size="12" fill="#E2E8F0">Go / Python / Rust</text>
 
-    <text x="822" y="124" class="mono" font-size="11.5" fill="#64748B">frontend:</text>
-    <text x="898" y="124" class="mono" font-size="11.5" fill="#E2E8F0">TypeScript · Vue 3 · Nuxt</text>
+    <text x="824" y="150" class="sans" font-size="12.5" fill="#64748B">前端</text>
+    <text x="892" y="150" class="mono" font-size="12" fill="#E2E8F0">TypeScript / Vue 3 / Nuxt</text>
 
-    <text x="822" y="148" class="mono" font-size="11.5" fill="#64748B">desktop:</text>
-    <text x="898" y="148" class="mono" font-size="11.5" fill="#E2E8F0">Tauri · C# · Java</text>
+    <text x="824" y="176" class="sans" font-size="12.5" fill="#64748B">客户端</text>
+    <text x="892" y="176" class="mono" font-size="12" fill="#E2E8F0">Tauri / C# / Java</text>
 
-    <text x="822" y="172" class="mono" font-size="11.5" fill="#64748B">data/ops:</text>
-    <text x="898" y="172" class="mono" font-size="11.5" fill="#E2E8F0">MySQL · Redis · Kafka · Docker</text>
-
-    <text x="822" y="196" class="mono" font-size="11.5" fill="#64748B">focus:</text>
-    <text x="898" y="196" class="mono" font-size="11.5" fill="#7DD3FC">consistency · craft · ai-ux</text>
-
-    <text x="822" y="220" class="mono" font-size="11.5" fill="#64748B">status:</text>
-    <text x="898" y="220" class="mono" font-size="11.5" fill="#34D399">open to interesting problems</text>
+    <text x="824" y="202" class="sans" font-size="12.5" fill="#64748B">邮箱</text>
+    <text x="892" y="202" class="mono" font-size="12" fill="#7DD3FC">johnson@eoait.com</text>
   </g>
 
-  <!-- Border & specular highlight -->
-  <rect x="1" y="1" width="1198" height="278" rx="18" stroke="#212836" stroke-width="1.2"/>
-  <line x1="120" y1="1" x2="1080" y2="1" stroke="url(#topEdge)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="266" rx="18" stroke="#212836" stroke-width="1.2"/>
 </svg>

@@ -1,18 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48" fill="none" role="img" aria-label="Footer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48" fill="none" role="img" aria-label="页脚">
   <defs>
-    <linearGradient id="line" x1="0" y1="12" x2="1200" y2="12" gradientUnits="userSpaceOnUse">
+    <linearGradient id="baseLine" x1="0" y1="12" x2="1200" y2="12" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#CBD5E1" stop-opacity="1"/>
-      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.55"/>
-      <stop offset="75%" stop-color="#CBD5E1" stop-opacity="1"/>
+      <stop offset="20%" stop-color="#CBD5E1" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#CBD5E1" stop-opacity="1"/>
       <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="glowSlide" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fc"><rect x="0" y="0" width="1200" height="48"/></clipPath>
     <style>
-      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+      @keyframes slide {
+        0% { transform: translateX(-200px); }
+        100% { transform: translateX(1240px); }
+      }
+      .runner { animation: slide 6s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .runner { animation: none; opacity: 0; } }
     </style>
   </defs>
-  <line x1="0" y1="12" x2="1200" y2="12" stroke="url(#line)" stroke-width="1"/>
-  <rect x="597" y="9" width="6" height="6" transform="rotate(45 600 12)" fill="#0284C7" opacity="0.8"/>
-  <text x="4" y="36" class="mono" font-size="10.5" letter-spacing="0.8" fill="#64748B">22.5431° N, 114.0579° E  ·  SHENZHEN, CHINA</text>
-  <text x="1196" y="36" text-anchor="end" class="mono" font-size="10.5" letter-spacing="0.8" fill="#64748B">CLARITY · CONSISTENCY · CRAFT  ·  @JOHNSON-0908</text>
+  <g clip-path="url(#fc)">
+    <line x1="0" y1="12" x2="1200" y2="12" stroke="url(#baseLine)" stroke-width="1"/>
+    <rect x="0" y="11.2" width="180" height="1.8" fill="url(#glowSlide)" class="runner"/>
+    <text x="4" y="36" class="sans" font-size="11.5" fill="#64748B">广东 · 深圳</text>
+    <text x="600" y="36" text-anchor="middle" class="sans" font-size="11.5" fill="#64748B">谢谢路过，有事欢迎发邮件交流</text>
+    <text x="1196" y="36" text-anchor="end" class="sans" font-size="11.5" fill="#64748B">@johnson-0908</text>
+  </g>
 </svg>
