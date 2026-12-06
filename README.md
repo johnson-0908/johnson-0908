@@ -1,63 +1,85 @@
 <p align="center">
-  <a href="https://johnson-0908.github.io" title="打开个人主页">
+  <a href="https://johnson-0908.github.io" title="打开互动版极客个人主页（带可输入终端、贪吃蛇和小工具）">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-zh-light.svg" />
-      <img alt="你好，我是 Johnson" src="./assets/hero-zh-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-geek-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-geek-light.svg" />
+      <img alt="Johnson 极客终端主页" src="./assets/terminal-geek-dark.svg" width="100%" />
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://johnson-0908.github.io"><b>个人主页</b></a>
-  &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
+  <a href="https://johnson-0908.github.io"><b>互动个人主页（终端 / 贪吃蛇 / 小工具）</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/johnson-0908?tab=repositories"><b>全部仓库</b></a>
-  &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="mailto:johnson@eoait.com"><b>发邮件</b>（johnson@eoait.com）</a>
 </p>
 
-<br />
+<p align="center">
+  <a href="https://johnson-0908.github.io/#widgets" title="点击去个人主页手动玩贪吃蛇">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-geek-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/snake-geek-light.svg" />
+      <img alt="近一年提交热力图与自动巡航贪吃蛇" src="./assets/snake-geek-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://johnson-0908.github.io/#widgets" title="点击去个人主页玩更多小组件">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/widgets-geek-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/widgets-geek-light.svg" />
+      <img alt="极客小组件仪表盘" src="./assets/widgets-geek-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+### `ls ~/skills` · 常用技术栈
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-zh-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-zh-light.svg" />
-    <img alt="GitHub 活跃概览" src="./assets/metrics-zh-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-geek-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-geek-light.svg" />
+    <img alt="常用技术栈" src="./assets/stack-geek-dark.svg" width="100%" />
   </picture>
 </p>
-
-### 常用技术栈
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-zh-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-zh-light.svg" />
-    <img alt="常用技术栈" src="./assets/stack-zh-dark.svg" width="100%" />
-  </picture>
-</p>
-
-### 关于我
-
-- 目前在 **深圳**，平时前后端都会写，也喜欢做些顺手的桌面小工具。
-- 写东西习惯把环境和脚本整理清楚，尽量做到能跑、好改、少踩坑。
-- 最近经常折腾 AI 辅助编程和自动化小工具，有好玩的想法欢迎交流。
 
 <details>
-  <summary><sub><b>展开看看：关于仓库里的更新源与联系方式</b></sub></summary>
+  <summary><code>$ cat ~/about.txt</code> &nbsp;<sub>（点我展开 · 简单自我介绍）</sub></summary>
   <br />
-  <ul>
-    <li>名称里带 <code>update</code> 的几个公开仓库主要用于存放客户端安装包与更新清单，方便自动更新。</li>
-    <li>日常不少代码在私有仓库里，公开区主要放文档、工具和可分享的小项目。</li>
-    <li>需要联系直接发邮件到 <a href="mailto:johnson@eoait.com"><code>johnson@eoait.com</code></a>，或者去 <a href="https://johnson-0908.github.io">个人主页</a> 看看。</li>
-  </ul>
+
+```text
+称呼：Johnson（JiangYongSheng）
+坐标：广东 · 深圳
+日常：前后端都会写，也爱顺手做些桌面小工具和自动化脚本。
+习惯：依赖锁清楚、脚本一键跑、尽量不给半年后的自己挖坑。
+说明：带 update 字样的公开仓库用于存放客户端安装包和自动更新清单。
+联系：johnson@eoait.com
+```
+
+</details>
+
+<details>
+  <summary><code>$ cat ~/now.log</code> &nbsp;<sub>（点我展开 · 最近在折腾啥）</sub></summary>
+  <br />
+
+```text
+[进行中] Go + Vue 3 / Nuxt 全栈应用与后台工具
+[进行中] 桌面端打包与 GitHub Releases OTA 自动更新链路
+[进行中] AI 辅助编程工作流与日常提效脚本
+[常驻中] Docker / 1Panel 容器化部署折腾
+```
+
 </details>
 
 <br />
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-zh-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-zh-light.svg" />
-    <img alt="页脚" src="./assets/footer-zh-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-geek-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-geek-light.svg" />
+    <img alt="状态底栏" src="./assets/footer-geek-dark.svg" width="100%" />
   </picture>
 </p>
