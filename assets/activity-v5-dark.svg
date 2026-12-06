@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="156" viewBox="0 0 1200 156" fill="none" role="img" aria-label="开发活跃度概览">
+  <defs>
+    <linearGradient id="ag" x1="0" y1="70" x2="0" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C9D1D9" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#C9D1D9" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Segoe UI', sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="154.5" rx="10" fill="#11161F" stroke="#262C36" stroke-width="1"/>
+
+  <!-- 顶部汇总栏 -->
+  <text x="48" y="34" class="sans" font-size="12" font-weight="600" fill="#F0F3F6">开发活跃概览</text>
+  <text x="1152" y="34" text-anchor="end" class="sans" font-size="12" fill="#7D8590">近一年提交 <tspan class="mono" font-weight="600" fill="#F0F3F6">190</tspan>   ·   活跃天数 <tspan class="mono" font-weight="600" fill="#F0F3F6">65</tspan>   ·   公开版本 <tspan class="mono" font-weight="600" fill="#F0F3F6">45</tspan>   ·   最长连续 <tspan class="mono" font-weight="600" fill="#F0F3F6">7</tspan> 天</text>
+  <line x1="48" y1="48" x2="1152" y2="48" stroke="#1D222B" stroke-width="1"/>
+
+  <!-- 左：26 周提交趋势 -->
+  <text x="48" y="65" class="sans" font-size="10.5" fill="#545D68">近 26 周趋势</text>
+  <line x1="48" y1="122" x2="552" y2="122" stroke="#1D222B" stroke-width="1"/>
+  <polygon points="48,122 48.0,80.6 68.2,113.4 88.3,78.4 108.5,74.0 128.6,91.5 148.8,91.5 169.0,95.9 189.1,98.1 209.3,111.2 229.4,78.4 249.6,100.3 269.8,120.0 289.9,102.5 310.1,117.8 330.2,120.0 350.4,120.0 370.6,120.0 390.7,120.0 410.9,104.7 431.0,106.9 451.2,120.0 471.4,120.0 491.5,120.0 511.7,120.0 531.8,120.0 552.0,100.3 552,122" fill="url(#ag)"/>
+  <polyline points="48.0,80.6 68.2,113.4 88.3,78.4 108.5,74.0 128.6,91.5 148.8,91.5 169.0,95.9 189.1,98.1 209.3,111.2 229.4,78.4 249.6,100.3 269.8,120.0 289.9,102.5 310.1,117.8 330.2,120.0 350.4,120.0 370.6,120.0 390.7,120.0 410.9,104.7 431.0,106.9 451.2,120.0 471.4,120.0 491.5,120.0 511.7,120.0 531.8,120.0 552.0,100.3" fill="none" stroke="#C9D1D9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="48" y="138" class="mono" font-size="9.5" fill="#7D8590">-26w</text>
+  <text x="552" y="138" text-anchor="end" class="sans" font-size="9.5" fill="#7D8590">本周</text>
+
+  <!-- 中缝分割线 -->
+  <line x1="600" y1="60" x2="600" y2="138" stroke="#1D222B" stroke-width="1"/>
+
+  <!-- 右：12 个月分布 -->
+  <text x="648" y="65" class="sans" font-size="10.5" fill="#545D68">近 12 个月分布</text>
+  <line x1="648" y1="122" x2="1148" y2="122" stroke="#1D222B" stroke-width="1"/>
+  <rect x="648" y="120.0" width="26" height="2.0" rx="2" fill="#1D222B"/><text x="661.0" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#7D8590">1月</text><rect x="691" y="120.0" width="26" height="2.0" rx="2" fill="#1D222B"/><text x="704.0" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#7D8590">2月</text><rect x="734" y="120.0" width="26" height="2.0" rx="2" fill="#1D222B"/><text x="747.0" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#7D8590">3月</text><rect x="777" y="114.2" width="26" height="7.8" rx="2" fill="#484F58"/><text x="790.0" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#7D8590">4月</text><rect x="820" y="116.8" width="26" height="5.2" rx="2" fill="#484F58"/><text x="833.0" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#7D8590">5月</text><rect x="863" y="84.1" width="26" height="37.9" rx="2" fill="#484F58"/><text x="876.0" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#7D8590">6月</text><rect x="906" y="72.0" width="26" height="50.0" rx="2" fill="#E6EDF3"/><text x="919.0" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#7D8590">7月</text><rect x="949" y="85.8" width="26" height="36.2" rx="2" fill="#484F58"/><text x="962.0" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#7D8590">8月</text><rect x="992" y="114.2" width="26" height="7.8" rx="2" fill="#484F58"/><text x="1005.0" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#7D8590">9月</text><rect x="1035" y="110.8" width="26" height="11.2" rx="2" fill="#484F58"/><text x="1048.0" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#7D8590">10月</text><rect x="1078" y="120.0" width="26" height="2.0" rx="2" fill="#1D222B"/><text x="1091.0" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#7D8590">11月</text><rect x="1121" y="114.2" width="26" height="7.8" rx="2" fill="#484F58"/><text x="1134.0" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#7D8590">12月</text>
+</svg>
