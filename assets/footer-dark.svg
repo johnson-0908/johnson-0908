@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48" fill="none" role="img" aria-label="Footer">
+  <defs>
+    <linearGradient id="line" x1="0" y1="12" x2="1200" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#212836" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#243047" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="75%" stop-color="#243047" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#212836" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <line x1="0" y1="12" x2="1200" y2="12" stroke="url(#line)" stroke-width="1"/>
+  <rect x="597" y="9" width="6" height="6" transform="rotate(45 600 12)" fill="#38BDF8" opacity="0.85"/>
+  <text x="4" y="36" class="mono" font-size="10.5" letter-spacing="0.8" fill="#64748B">22.5431° N, 114.0579° E  ·  SHENZHEN, CHINA</text>
+  <text x="1196" y="36" text-anchor="end" class="mono" font-size="10.5" letter-spacing="0.8" fill="#64748B">CLARITY · CONSISTENCY · CRAFT  ·  @JOHNSON-0908</text>
+</svg>
